@@ -1,0 +1,42 @@
+# Virtual environment directories to ignore
+venv/
+.venv/
+env/
+
+# Python cache files to ignore
+__pycache__/
+__pycache__/*
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# IDE and editor files to ignore
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Log files to ignore
+*.log
+
+# Test result files to ignore
+*.xml
+*.html
+*.json
+tests/results/
+
+# Environment variable files to ignore
+.env
+
+# OS generated files to ignore
+.DS_Store
+Thumbs.db
+
+# Playwright generated files to ignore
+playwright-report/
+playwright-report/*
+screenshots/
+screenshots/*
+videos/ 
+videos/*
+trace/*
