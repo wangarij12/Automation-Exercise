@@ -44,6 +44,9 @@ def account_information_details(page):
     account_information_address_input(page).fill(user["address"])
     logger.info(f"Filled address: {user['address']}")
     
+    account_information_email_input(page).fill(user["email"])
+    logger.info(f"Filled user email with {signup_email_input}")
+    
     account_information_country_select(page).select_option('United States')
     logger.info("Selected country")
     

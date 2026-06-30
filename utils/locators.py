@@ -61,6 +61,9 @@ def account_information_first_name_input(page):
 def account_information_last_name_input(page):
     return page.get_by_role('textbox', name = 'Last name *')
 
+def account_information_email_input(page):
+    return page.locator('form').filter(has_text='Signup').get_by_placeholder('Email Address')
+
 def account_information_address_input(page):
     return page.get_by_role('textbox', name = 'Address * (Street address, P.')
 

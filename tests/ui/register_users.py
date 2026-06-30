@@ -31,7 +31,8 @@ def test_register_users(page):
     
     home_page.logged_in_as_user_heading(page)
     logger.info("Verified user is logged in")
-    
+
+def delete_account_after_test(page):
     home_page.delete_account(page)
     expect(automation_excercise_heading(page)).to_be_visible(timeout=5000)
     logger.info("Deleted account after test completion")

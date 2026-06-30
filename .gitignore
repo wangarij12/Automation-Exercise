@@ -40,3 +40,9 @@ screenshots/*
 videos/ 
 videos/*
 trace/*
+
+playwright
+playwright/
+
+node_modules/
+
