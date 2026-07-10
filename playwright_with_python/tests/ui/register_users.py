@@ -1,7 +1,7 @@
-from pages import signup_page
-from pages import account_info_page
-from pages import home_page
-from pages.home_page import *
+from playwright_with_python.pages import signup_page
+from playwright_with_python.pages import account_info_page
+from playwright_with_python.pages import home_page
+from playwright_with_python.pages.home_page import *
 import os
 import logging
 from playwright.sync_api import expect

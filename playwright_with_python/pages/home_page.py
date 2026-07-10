@@ -1,4 +1,4 @@
-from utils.locators import *
+from playwright_with_python.utils.locators import *
 import os
 
 def navigate_to_home_page(page):

@@ -1,7 +1,7 @@
-from utils.locators import *
+from playwright_with_python.utils.locators import *
 import os
 from playwright.sync_api import expect
-from utils.data_factory import generate_user
+from playwright_with_python.utils.data_factory import generate_user
 
 def signup_user(page):
     user = generate_user()

@@ -1,6 +1,6 @@
 import os
-from utils.locators import *
-from utils.data_factory import generate_user
+from playwright_with_python.utils.locators import *
+from playwright_with_python.utils.data_factory import generate_user
 import logging
 from faker import Faker
 

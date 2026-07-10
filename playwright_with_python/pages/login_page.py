@@ -1,5 +1,5 @@
 import os
-from utils.locators import *
+from playwright_with_python.utils.locators import *
 from playwright.sync_api import expect
 
 def navigate_to_login_page(page):
